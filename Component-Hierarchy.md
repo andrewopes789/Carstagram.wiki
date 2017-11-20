@@ -20,18 +20,18 @@
       * State: `photos[:id]`, `users[:id]`, `ui`
 
 * `ProfileIndexContainer` + `PhotoIndex`
-  * Route: `/#/:userId`
-  * State: photos, users
+  * Route: `/#/users/:userId`
+  * State: `photos`, `users`
   * Components:
     * `PhotoIndexItem`
       * State: `photos[:id]`, `users[:id]`, `ui`
 
 * `PhotoShowContainer` + `PhotoShow`
-  * Route: `/#/:userId/:photoId`
+  * Route: `/#/photos/:photoId`
   * State: `photos[:id]`, `users[:id]`, `ui`
 
 * `PhotoFormContainer` + `PhotoForm`
-  * Route: `/#/:userId/:photoId/edit`
+  * Route: `/#/:photos/:photoId/edit`
   * State: `errors.PhotoForm`
 
 ## Session
