@@ -1,29 +1,40 @@
-### Functional Component Hierarchy
+## Functional Component Hierarchy
 * `Root`
   * `App`
     * `NavBar`
     * `MainPage`
     * `Footer`
 
-### NavBar
+## NavBar
 * `NavBar`
-  * Components
+  * Components:
+    * `SessionButtonsContainer` + `SessionButtons`
+      * State: `session`
 
-### Photos
+## Photos
 * `PhotoIndexContainer` + `PhotoIndex`
   * Route: `/#`
   * State: `photos`, `users`
   * Components:
     * `PhotoIndexItem`
-      * State: `photos[:id]`, `users[:username]`, `ui`
+      * State: `photos[:id]`, `users[:id]`, `ui`
 
 * `ProfileIndexContainer` + `PhotoIndex`
-  * Route: `/#/:username`
+  * Route: `/#/:userId`
   * State: photos, users
   * Components:
     * `PhotoIndexItem`
-      * State: `photos[:id]`, `users[:username]`, `ui`
+      * State: `photos[:id]`, `users[:id]`, `ui`
 
 * `PhotoShowContainer` + `PhotoShow`
-  * Route: `/#/:username/:photoId`
+  * Route: `/#/:userId/:photoId`
   * State: `photos[:id]`, `users[:id]`, `ui`
+
+* `PhotoFormContainer` + `PhotoForm`
+  * Route: `/#/:userId/:photoId/edit`
+  * State: `errors.PhotoForm`
+
+## Session
+* `SessionFormContainer` + `SessionForm`
+  * Route: `/#/login` and `/#/signup`
+  * State: `errors.login`
