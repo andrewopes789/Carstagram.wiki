@@ -25,7 +25,7 @@
 * `POST /api/photos/:id/comments` - post a comment
 * `DELETE /api/photos/:photoId/comments/:commentId` - delete a comment
 
-### Frontend Routes
+## Frontend Routes
 * `/login`
 * `/signup`
 * `/feed` - photos feed, homepage
