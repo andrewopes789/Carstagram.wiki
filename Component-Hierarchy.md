@@ -1,16 +1,16 @@
 ### Functional Component Hierarchy
 * Root
-* * App
-* * * NavBar
-* * * MainPage
-* * * Footer
+  * App
+    * NavBar
+    * MainPage
+    * Footer
 
 ### NavBar
 * NavBar
-* * Components
+  * Components
 
 ### Photos
 * `PhotoIndexContainer` + `PhotoIndex`
-* * Route: `/#/`
-* * State: `photos`, `users`
+  * Route: `/#/`
+  * State: `photos`, `users`
  
