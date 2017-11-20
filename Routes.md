@@ -1,1 +1,34 @@
-Routes
+# Routes
+
+## HTML
+* `GET/``StaticPagesController#root`
+
+## API Endpoints
+`users`
+* `POST /api/users` - sign up
+
+`session`
+* `POST /api/session` - log in
+* `DELETE /api/session` - log out
+
+`photos`
+* `GET /api/photos` - returns recent photos of users that current user follows
+* `GET /api/photos/:id` - returns photo
+* `PATCH /api/photos/:id` - edit a photo
+* `DELETE /api/photos/:id` - remove a photo
+
+`likes`
+* `POST /api/likes` - like a photo
+* `DELETE /api/likes` - unlike a photo
+
+`comments`
+* `POST /api/photos/:id/comments` - post a comment
+* `DELETE /api/photos/:photoId/comments/:commentId` - delete a comment
+
+### Frontend Routes
+* `/login`
+* `/signup`
+* `/feed` - photos feed, homepage
+* `/users/:userId` - user profile
+* `/photos/:photoId` - photo show
+* `/photos/:photoId/edit` - update a photo caption
