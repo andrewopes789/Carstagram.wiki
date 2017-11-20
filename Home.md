@@ -1,6 +1,6 @@
 Welcome to the carstagram wiki!
 
-## Carstagram Design Documents
+# Carstagram Design Documents
 
 [Carstagram Live]()
 
