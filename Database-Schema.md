@@ -39,3 +39,7 @@
 | photo_id        | integer   | not null, indexed, foreign_key |
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
+
+* `user_id` references `users`
+* `photo_id` references `photos`
+* index on `[:photo_id, :user_id], unique: true`
