@@ -9,4 +9,4 @@ Welcome to the carstagram wiki!
 * [Component Hierarchy](component-hierarchy)
 * [Sample State](sample-state)
 * [Routes](routes)
-* [Schema](schema)
+* [Schema](database-schema)
