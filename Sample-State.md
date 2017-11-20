@@ -8,7 +8,7 @@
             author_id: 11,
             likes: 66,
             current_user_likes: true
-          }
+          },
           2: {
             id: 2,
             img_url: "https://unsplash.com/photos/5o03oUOP9QE"
@@ -16,7 +16,7 @@
             author_id: 12,
             likes: 72,
             current_user_likes: false
-          }
+          },
           3: {
             id: 3,
             img_url: "https://unsplash.com/photos/JY_74wxi2dA"
@@ -31,12 +31,12 @@
              id: 11,
              username: "carsworldwide",
              img_url: "https://unsplash.com/photos/1mn6ERT0XNc"
-          }    
+          },    
           12: {
              id: 12,
              username: "ilovebentleys",
              img_url: "https://unsplash.com/photos/cAbH8B-14Vo"
-          }
+          },
           13: {
             id: 13,
             username: "artcar123",
