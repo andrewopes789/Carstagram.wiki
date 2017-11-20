@@ -1,7 +1,7 @@
 # Wireframes
 
 ## Session Form
-* Right hand box is the session form, on the larger main page
+* Right hand box is the SessioForm, on the larger MainPage
 * Footer contains relevant company information
 
 ![login/signup page](https://github.com/andrewopes789/carstagram/blob/master/wireframes/login:signup_page.png)
