@@ -40,6 +40,15 @@
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
 
-* `user_id` references `users`
+## `follows`
+|   column name   | data type |            details             |
+|-----------------|-----------|--------------------------------|
+| id              | integer   | not null, primary key          |
+| followee_id     | integer   | not null, indexed, foreign_key |
+| follower_id     | integer   | not null, indexed, foreign_key |
+| created_at      | datetime  | not null                       |
+| updated_at      | datetime  | not null                       |
+
+* `user_id`, `followee_id`, `follower_id` references `users`
 * `photo_id` references `photos`
-* index on `[:photo_id, :user_id], unique: true`
+* index on `[:photo_id, :user_id, :followee_id, :follower_id], unique: true`
