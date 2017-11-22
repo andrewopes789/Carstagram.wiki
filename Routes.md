@@ -20,7 +20,7 @@
 
 `likes`
 * `POST /api/likes` - like a photo
-* `DELETE /api/likes` - unlike a photo
+* `DELETE /api/likes/:likeId` - unlike a photo
 
 `comments`
 * `POST /api/photos/:id/comments` - post a comment
