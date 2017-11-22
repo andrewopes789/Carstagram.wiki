@@ -14,16 +14,16 @@
 `photos`
 * `GET /api/photos?profile=true` - returns recent photos of users that current user follows
 * `POST /api/photos` - posts a photo
-* `GET /api/photos/:id` - shows a photo
-* `PATCH /api/photos/:id/edit` - edit a photo's caption
-* `DELETE /api/photos/:id` - remove a photo
+* `GET /api/photos/:photoId` - shows a photo
+* `PATCH /api/photos/:photoId/edit` - edit a photo's caption
+* `DELETE /api/photos/:photoId` - remove a photo
 
 `likes`
 * `POST /api/likes` - like a photo
 * `DELETE /api/likes/:likeId` - unlike a photo
 
 `comments`
-* `POST /api/photos/:id/comments` - post a comment
+* `POST /api/photos/:photoId/comments` - post a comment
 * `DELETE /api/photos/:photoId/comments/:commentId` - delete a comment
 
 ## Frontend Routes
