@@ -13,28 +13,32 @@
 
 ## Photos
 * `PhotoIndexContainer` + `PhotoIndex`
-  * Route: `/#`
+  * Route: `/`
   * State: `photos`, `users`
   * Components:
     * `PhotoIndexItem`
       * State: `photos[:id]`, `users[:id]`, `ui`
 
-* `ProfileIndexContainer` + `PhotoIndex`
-  * Route: `/#/users/:userId`
+* `ProfileIndexContainer` + `ProfilePhotoIndex`
+  * Route: `/users/:userId`
   * State: `photos`, `users`
   * Components:
-    * `PhotoIndexItem`
+    * `ProfilePhotoIndexItem`
       * State: `photos[:id]`, `users[:id]`, `ui`
 
 * `PhotoShowContainer` + `PhotoShow`
-  * Route: `/#/photos/:photoId`
+  * Route: `/photos/:photoId`
   * State: `photos[:id]`, `users[:id]`, `ui`
 
 * `PhotoFormContainer` + `PhotoForm`
-  * Route: `/#/:photos/:photoId/edit`
-  * State: `errors.PhotoForm`
+  * Edit Photo Caption:
+     * Route: `/photos/:photoId/edit`
+     * State: `errors.PhotoForm`
+  * Upload Photo:
+     * Route: `/photos/new`
+     * State: `errors.PhotoForm`
 
 ## Session
 * `SessionFormContainer` + `SessionForm`
-  * Route: `/#/login` and `/#/signup`
+  * Route: `/login` and `/signup`
   * State: `errors.login`
