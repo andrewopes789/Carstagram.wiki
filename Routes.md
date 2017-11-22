@@ -13,6 +13,7 @@
 
 `photos`
 * `GET /api/photos` - returns recent photos of users that current user follows
+* `POST /api/photos` - posts a photo
 * `GET /api/photos/:id` - returns photo
 * `PATCH /api/photos/:id` - edit a photo
 * `DELETE /api/photos/:id` - remove a photo
@@ -28,7 +29,7 @@
 ## Frontend Routes
 * `/login`
 * `/signup`
-* `/feed` - photos feed, homepage
+* `/` - photos feed, homepage
 * `/users/:userId` - user profile
 * `/photos/:photoId` - photo show
 * `/photos/:photoId/edit` - update a photo caption
