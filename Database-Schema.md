@@ -50,6 +50,6 @@
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
 
-* `user_id`, `followee_id`, `follower_id` references `users`
+* `user_id`, `following_id`, `follower_id` references `users`
 * `photo_id` references `photos`
-* index on `[:photo_id, :user_id, :followee_id, :follower_id], unique: true`
+* index on `[:photo_id, :user_id, :following_id, :follower_id], unique: true`
