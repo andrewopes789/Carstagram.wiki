@@ -12,7 +12,7 @@
 * `DELETE /api/session` - log out
 
 `photos`
-* `GET /api/photos` - returns recent photos of users that current user follows
+* `GET /api/photos?profile=true` - returns recent photos of users that current user follows
 * `POST /api/photos` - posts a photo
 * `GET /api/photos/:id` - shows a photo
 * `PATCH /api/photos/:id/edit` - edit a photo's caption
