@@ -15,7 +15,7 @@
 * `GET /api/photos` - returns recent photos of users that current user follows
 * `POST /api/photos` - posts a photo
 * `GET /api/photos/:id` - returns photo
-* `PATCH /api/photos/:id` - edit a photo
+* `PATCH /api/photos/:id` - edit a photo's caption
 * `DELETE /api/photos/:id` - remove a photo
 
 `likes`
