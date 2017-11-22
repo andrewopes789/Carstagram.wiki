@@ -24,7 +24,7 @@
 
 `comments`
 * `POST /api/photos/:photoId/comments` - post a comment
-* `DELETE /api/photos/:photoId/comments/:commentId` - delete a comment
+* `DELETE /api/comments/:commentId` - delete a comment
 
 ## Frontend Routes
 * `/login`
